@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.realytix/mcp",
+  "title": "Realytix",
+  "description": "Amazon product research and launch planning from your AI assistant. OAuth sign-in. Pro+AI plan.",
+  "websiteUrl": "https://realytix.io/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.realytix.io/mcp" }
+  ]
+}
